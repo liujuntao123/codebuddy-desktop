@@ -1,8 +1,8 @@
 {
   "name": "codebuddy-desktop",
   "productName": "codebuddy-desktop",
-  "version": "1.2.23",
-  "codebuddyCliVersion": "2.190.0",
+  "version": "1.2.24",
+  "codebuddyCliVersion": "2.191.0",
   "description": "Self-contained Windows desktop client for CodeBuddy Code — tray-resident, zero dependencies",
   "main": "main.js",
   "private": true,
